@@ -4,7 +4,7 @@
 #include <Novice.h>
 #include <cmath>
 
-const char kWindowTitle[] = "LE2B_28_ヤマダ_ナオ_MT4___確認課題";
+const char kWindowTitle[] = "LE2B_28_ヤマダ_ナオ_MT4_01_01_確認課題";
 
 using namespace KamataEngine;
 
