@@ -1,6 +1,8 @@
 #include <Novice.h>
 
-const char kWindowTitle[] = "LE2B_28_ヤマダ_ナオ_MT4___確認課題";
+const char kWindowTitle[] = "LE2B_28_ヤマダ_ナオ_MT4_01_02_確認課題";
+
+
 
 // Windowsアプリでのエントリーポイント(main関数)
 int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
